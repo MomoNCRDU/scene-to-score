@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.env
+# Download datasets and large feature/encoder files separately.
+/data/
+/models/vit_encoder/
+/results/**/fma_features.csv
+/results/**/deam_features.csv
+/results/**/uploads_*.csv
+/examples/*.mp4
+/examples/outputs/

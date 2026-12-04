@@ -1,0 +1,11 @@
+{
+  "checkpoint_sha256": "bcc403df9f8f13e444c7286572b9e3e4328525ae958c49be779fa036d8de1715",
+  "scalers_sha256": "89ff43fa5695aa424d4ea1cf0b4970a4ecd29ed1975f51f0d7359487f000098a",
+  "smoke_subset": false,
+  "feature_seconds": 30.0,
+  "catalog_sha256": "4c31823dd836167c7d8033ea8653b3b71280108dff37714ebdbaf73a8027a5fa",
+  "counts": {
+    "fma": 20830,
+    "deam": 1737
+  }
+}

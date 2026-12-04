@@ -1,0 +1,139 @@
+{
+  "official_fma": {
+    "training": 19922,
+    "validation": 2505,
+    "test": 2573
+  },
+  "excluded_fma": {
+    "artist_matches_deam": 3669,
+    "missing_identity": 15,
+    "title_matches_deam": 444,
+    "cross_split_recording": 1,
+    "cross_split_artist_name": 24
+  },
+  "excluded_deam_cross_split_recordings": 7,
+  "excluded_deam_cross_split_artist_name": 0,
+  "deam_counts": {
+    "training": 1213,
+    "validation": 262,
+    "test": 262
+  },
+  "fma_counts": {
+    "training": 16713,
+    "validation": 2158,
+    "test": 1976
+  },
+  "genre_to_id": {
+    "Blues": 0,
+    "Classical": 1,
+    "Country": 2,
+    "Easy Listening": 3,
+    "Electronic": 4,
+    "Experimental": 5,
+    "Folk": 6,
+    "Hip-Hop": 7,
+    "Instrumental": 8,
+    "International": 9,
+    "Jazz": 10,
+    "Old-Time / Historic": 11,
+    "Pop": 12,
+    "Rock": 13,
+    "Soul-RnB": 14,
+    "Spoken": 15
+  },
+  "fma_genre_counts": {
+    "Blues": {
+      "test": 0,
+      "training": 32,
+      "validation": 0
+    },
+    "Classical": {
+      "test": 6,
+      "training": 286,
+      "validation": 8
+    },
+    "Country": {
+      "test": 14,
+      "training": 88,
+      "validation": 18
+    },
+    "Easy Listening": {
+      "test": 6,
+      "training": 9,
+      "validation": 2
+    },
+    "Electronic": {
+      "test": 505,
+      "training": 4172,
+      "validation": 560
+    },
+    "Experimental": {
+      "test": 174,
+      "training": 1645,
+      "validation": 212
+    },
+    "Folk": {
+      "test": 151,
+      "training": 1035,
+      "validation": 139
+    },
+    "Hip-Hop": {
+      "test": 60,
+      "training": 1253,
+      "validation": 190
+    },
+    "Instrumental": {
+      "test": 164,
+      "training": 890,
+      "validation": 114
+    },
+    "International": {
+      "test": 70,
+      "training": 757,
+      "validation": 97
+    },
+    "Jazz": {
+      "test": 20,
+      "training": 181,
+      "validation": 14
+    },
+    "Old-Time / Historic": {
+      "test": 51,
+      "training": 397,
+      "validation": 51
+    },
+    "Pop": {
+      "test": 108,
+      "training": 779,
+      "validation": 117
+    },
+    "Rock": {
+      "test": 636,
+      "training": 5054,
+      "validation": 607
+    },
+    "Soul-RnB": {
+      "test": 0,
+      "training": 52,
+      "validation": 18
+    },
+    "Spoken": {
+      "test": 11,
+      "training": 83,
+      "validation": 11
+    }
+  },
+  "genres_without_validation_examples": [
+    "Blues"
+  ],
+  "genres_without_test_examples": [
+    "Blues",
+    "Soul-RnB"
+  ],
+  "deam_artist_overlap_counts": {
+    "training_validation": 110,
+    "training_test": 112,
+    "validation_test": 47
+  },
+  "deam_test_verified_against_saved_report": true
+}

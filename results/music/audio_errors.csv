@@ -1,0 +1,18 @@
+sample_id,split,error
+fma:1486,training,
+fma:5574,test,
+fma:65753,validation,
+fma:80391,training,
+fma:98558,training,
+fma:98560,training,
+fma:98565,training,Audio shorter than 2 seconds
+fma:98567,training,Audio shorter than 2 seconds
+fma:98569,training,Audio shorter than 2 seconds
+fma:98571,training,
+fma:99134,training,
+fma:105247,training,
+fma:108925,training,
+fma:126981,training,
+fma:127336,training,
+fma:133297,training,
+fma:143992,training,

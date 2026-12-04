@@ -1,0 +1,20 @@
+{
+  "num_songs": 1744,
+  "train_count": 1220,
+  "validation_count": 262,
+  "test_count": 262,
+  "device": "cpu",
+  "model": {
+    "valence_mae": 0.6869,
+    "arousal_mae": 0.7728,
+    "overall_mae": 0.7299,
+    "overall_rmse": 0.9094
+  },
+  "mean_baseline": {
+    "valence_mae": 1.0075,
+    "arousal_mae": 1.1111,
+    "overall_mae": 1.0593,
+    "overall_rmse": 1.2724
+  },
+  "label_scale": "DEAM static valence/arousal: 1\u20139"
+}

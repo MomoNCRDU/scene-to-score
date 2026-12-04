@@ -1,0 +1,71 @@
+{
+  "deam": {
+    "valence_mae": 0.7052,
+    "arousal_mae": 0.7659,
+    "overall_mae": 0.7356,
+    "overall_rmse": 0.925
+  },
+  "deam_mean_baseline": {
+    "valence_mae": 1.0072,
+    "arousal_mae": 1.1115,
+    "overall_mae": 1.0593,
+    "overall_rmse": 1.2724
+  },
+  "fma": {
+    "accuracy": 0.5832911392405064,
+    "balanced_accuracy": 0.3240538587256906,
+    "macro_f1": 0.31126612560245004,
+    "evaluated_genres": [
+      "Classical",
+      "Country",
+      "Easy Listening",
+      "Electronic",
+      "Experimental",
+      "Folk",
+      "Hip-Hop",
+      "Instrumental",
+      "International",
+      "Jazz",
+      "Old-Time / Historic",
+      "Pop",
+      "Rock",
+      "Spoken"
+    ],
+    "genres_without_test_examples": [
+      "Blues",
+      "Soul-RnB"
+    ]
+  },
+  "counts": {
+    "deam": {
+      "training": 1213,
+      "validation": 262,
+      "test": 262
+    },
+    "fma": {
+      "training": 16698,
+      "validation": 2157,
+      "test": 1975
+    }
+  },
+  "genre_to_id": {
+    "Blues": 0,
+    "Classical": 1,
+    "Country": 2,
+    "Easy Listening": 3,
+    "Electronic": 4,
+    "Experimental": 5,
+    "Folk": 6,
+    "Hip-Hop": 7,
+    "Instrumental": 8,
+    "International": 9,
+    "Jazz": 10,
+    "Old-Time / Historic": 11,
+    "Pop": 12,
+    "Rock": 13,
+    "Soul-RnB": 14,
+    "Spoken": 15
+  },
+  "seconds": 30.0,
+  "smoke_subset": false
+}

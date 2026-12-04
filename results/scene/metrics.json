@@ -1,0 +1,67 @@
+{
+  "dataset": "Video2Reaction",
+  "input": "ViT visual_feature only (mean + std pooling, 1536 dimensions)",
+  "output": "21-way audience-reaction distribution (derived from comments)",
+  "splits": {
+    "train": 7243,
+    "val": 1035,
+    "test": 2070
+  },
+  "device": "cuda",
+  "best_epoch": 4,
+  "emotion_order": [
+    "amusement",
+    "excitement",
+    "joy",
+    "caring",
+    "admiration",
+    "relief",
+    "approval",
+    "fear",
+    "nervousness",
+    "embarrassment",
+    "disappointment",
+    "sadness",
+    "grief",
+    "disgust",
+    "anger",
+    "annoyance",
+    "disapproval",
+    "realization",
+    "surprise",
+    "curiosity",
+    "confusion"
+  ],
+  "validation": {
+    "mlp": {
+      "js_divergence": 0.153515,
+      "total_variation_distance": 0.39557,
+      "top1_accuracy": 0.491787,
+      "top3_accuracy": 0.907246,
+      "cross_entropy": 2.058995
+    },
+    "mean_baseline": {
+      "js_divergence": 0.175825,
+      "total_variation_distance": 0.439082,
+      "top1_accuracy": 0.392271,
+      "top3_accuracy": 0.897585,
+      "cross_entropy": 2.145033
+    }
+  },
+  "test": {
+    "mlp": {
+      "js_divergence": 0.151629,
+      "total_variation_distance": 0.392727,
+      "top1_accuracy": 0.5,
+      "top3_accuracy": 0.911594,
+      "cross_entropy": 2.059835
+    },
+    "mean_baseline": {
+      "js_divergence": 0.175302,
+      "total_variation_distance": 0.436947,
+      "top1_accuracy": 0.38744,
+      "top3_accuracy": 0.897101,
+      "cross_entropy": 2.14881
+    }
+  }
+}
